@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<main class="dashboard">
+  <h1>Welcome to Dashboard</h1>
+  <p>Signed in as {{ username }}</p>
+  <form method="post" action="{{ url_for('logout') }}">
+    <button type="submit" class="danger">Logout</button>
+  </form>
+</main>
+{% endblock %}

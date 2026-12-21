@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+*.sqlite3
+*.sqlite
+*.db
+*.accdb
+*.laccdb
+*.log
+*.cookies
+*.txt.cookies
+sms-test.cookies
+phone-test.cookies
+cookies.txt

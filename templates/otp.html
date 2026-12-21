@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}OTP Verification{% endblock %}
+{% block content %}
+<main class="login-card otp-card">
+  <h1>Verify OTP</h1>
+  <p>OTP sent to {{ session.get('target_label', 'your registered account') }}</p>
+  <form method="post" action="{{ url_for('verify') }}">
+    <label for="otp">OTP Required:</label>
+    <input id="otp" name="otp" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required>
+    <div class="actions">
+      <button type="submit" class="primary">Verify OTP</button>
+    </div>
+  </form>
+  <p id="countdown"></p>
+  <form method="post" action="{{ url_for('resend') }}">
+    <button id="resend" type="submit" class="secondary" hidden>Resend</button>
+  </form>
+</main>
+{% endblock %}

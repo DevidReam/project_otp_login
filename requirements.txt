@@ -1,0 +1,4 @@
+Flask>=3.1,<4
+python-dotenv>=1.2,<2
+pyodbc>=5,<6
+requests>=2.32,<3

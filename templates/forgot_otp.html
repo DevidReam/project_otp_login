@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Password Reset OTP{% endblock %}
+{% block content %}
+<main class="login-card otp-card">
+  <h1>Verify OTP</h1>
+  <form method="post" action="{{ url_for('forgot_otp_post') }}">
+    <label for="otp">OTP:</label>
+    <input id="otp" name="otp" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required>
+    <div class="actions">
+      <button type="submit" class="primary">Verify OTP</button>
+      <a class="button" href="{{ url_for('forgot_password') }}">Cancel</a>
+    </div>
+  </form>
+</main>
+{% endblock %}

@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Login{% endblock %}
+{% block content %}
+<main class="login-card">
+  <h1>User Login</h1>
+  <form method="post" action="{{ url_for('login_post') }}">
+    <label for="username">Username:</label>
+    <input id="username" name="username" autocomplete="username" required>
+
+    <label for="password">Password:</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required>
+
+    <fieldset>
+      <legend>Choose verify</legend>
+      <label class="choice"><input type="radio" name="method" value="phone" checked> Phone ***xx verify</label>
+      <label class="choice"><input type="radio" name="method" value="email"> Email ***@domain verify</label>
+    </fieldset>
+
+    <div class="actions">
+      <button type="submit" class="primary">Login</button>
+      <a class="button danger" href="{{ url_for('forgot_password') }}">Forgot Password</a>
+    </div>
+  </form>
+</main>
+{% endblock %}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OTP Login Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="login-card" id="login-view">
+    <h1>User Login</h1>
+    <form id="login-form">
+      <label for="username">Username:</label>
+      <input id="username" autocomplete="username" value="demo" required>
+
+      <label for="password">Password:</label>
+      <input id="password" type="password" autocomplete="current-password" value="demo123" required>
+
+      <fieldset>
+        <legend>Choose verify</legend>
+        <label class="choice"><input type="radio" name="method" value="phone" checked> Phone ***xx verify</label>
+        <label class="choice"><input type="radio" name="method" value="email"> Email ***@domain verify</label>
+      </fieldset>
+
+      <p class="demo-note">GitHub Pages demo: use username <strong>demo</strong> and password <strong>demo123</strong>.</p>
+      <div class="actions">
+        <button type="submit" class="primary">Login</button>
+        <a class="button danger" href="#forgot">Forgot Password</a>
+      </div>
+    </form>
+  </main>
+
+  <main class="login-card otp-card" id="otp-view" hidden>
+    <h1>Verify OTP</h1>
+    <p>Demo OTP: <strong>123456</strong></p>
+    <form id="otp-form">
+      <label for="otp">OTP:</label>
+      <input id="otp" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required>
+      <div class="actions">
+        <button type="submit" class="primary">Verify OTP</button>
+        <button type="button" id="otp-back" class="secondary">Back</button>
+      </div>
+    </form>
+  </main>
+
+  <main class="dashboard" id="dashboard-view" hidden>
+    <h1>Welcome to Dashboard</h1>
+    <p>Static GitHub Pages demo</p>
+    <button type="button" id="logout" class="danger">Logout</button>
+  </main>
+
+  <main class="login-card" id="forgot-view" hidden>
+    <h1>Forgot Password</h1>
+    <p>This static demo does not reset real accounts.</p>
+    <div class="actions">
+      <a class="button" href="#login">Back to Login</a>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -16,10 +16,10 @@ document.getElementById("login-form").addEventListener("submit", (event) => {
   event.preventDefault();
   const username = document.getElementById("username").value.trim();
   const password = document.getElementById("password").value;
-  if (username === "demo" && password === "demo123") {
+  if (username === "demo-admin" && password === "demo-password") {
     show("otp");
   } else {
-    alert("Demo login only: use demo / demo123.");
+    alert("Demo login only: use demo-admin / demo-password.");
   }
 });
 
